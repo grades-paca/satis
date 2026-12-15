@@ -8,15 +8,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:grades-paca/msvc-contracts.git",
-                    "reference": "03f16893f1785c4ee5ea929ec8c0b3a00da3a6d0"
+                    "reference": "5cddaf45328360f9b6d51d9e8f707cd21af5281b"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/grades-paca/msvc-contracts/zipball/03f16893f1785c4ee5ea929ec8c0b3a00da3a6d0",
-                    "reference": "03f16893f1785c4ee5ea929ec8c0b3a00da3a6d0",
+                    "url": "https://api.github.com/repos/grades-paca/msvc-contracts/zipball/5cddaf45328360f9b6d51d9e8f707cd21af5281b",
+                    "reference": "5cddaf45328360f9b6d51d9e8f707cd21af5281b",
                     "shasum": ""
                 },
-                "time": "2026-11-03T10:53:26+00:00",
+                "time": "2026-12-15T08:02:56+00:00",
                 "default-branch": true,
                 "type": "library",
                 "autoload": {
